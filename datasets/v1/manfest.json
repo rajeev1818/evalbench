@@ -1,0 +1,12 @@
+{
+    "name": "email-extraction",
+    "version": "1.0.0",
+    "total_cases": 50,
+    "splits": {
+        "dev": 30,
+        "test": 20
+    },
+    "source": "synthetic",
+    "labeling_policy_version": "1.0.0",
+    "annotation_method": "human_reviewed"
+}
